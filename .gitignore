@@ -1,0 +1,23 @@
+# Outputs
+dist/
+out/
+*.log
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.history/
+
+# LaTeX/Pandoc aux files (au cas où)
+*.aux
+*.out
+*.toc
+
+
